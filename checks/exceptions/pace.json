@@ -336,6 +336,14 @@
       "segment": "3 run",
       "reason": "B-type distances unchanged from 2025 (「Bタイプ(セミロング)の距離は前年同様です」, run 23 km) and another 「灼熱の皆生」 day (33.9 °C); 9:50/km is genuine.",
       "source": "https://www.kaike-triathlon.com/?p=5969"
+    },
+    {
+      "event": "im703_valdivia",
+      "date": "2026-11-29",
+      "category": "im703_valdivia_2026",
+      "segment": "1 swim",
+      "reason": "Full 1.9 km one-loop swim in the Calle-Calle River, started on the ebb tide (forecast 1.41 m to 0.34 m from 04:40 to 12:15) with a favourable current over the whole course; the women's winner said the water was very fast. PROs swam 16:13-16:28 (2025: 19:39). The ratio of the fastest PRO swim to the finishers' median rose (0.59 in 2025, 0.66 in 2026), as a uniform current gives and a shortened course does not.",
+      "source": "https://www.ironman.com/sites/default/files/2026-11/70.3%20Valdivia%2026%20Athlete%20Guide%20ENG%20Nov%2016.pdf"
     }
   ]
 }
