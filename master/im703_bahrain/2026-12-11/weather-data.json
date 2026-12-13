@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "sunrise": "06:14",
+  "sunset": "16:46",
+  "minTemp": 14.5,
+  "maxTemp": 19.7,
+  "hourly": [
+    {
+      "time": "3",
+      "weatherCode": "CLOUDY",
+      "temp": 14.9,
+      "humidity": 58,
+      "dewPoint": 6.8,
+      "pressure": 1022.5,
+      "pressureChange": "",
+      "windDirectionCode": "WNW",
+      "windSpeed": 7.1,
+      "visibility": "---",
+      "discomfortIndex": 59
+    },
+    {
+      "time": "6",
+      "weatherCode": "CLOUDY",
+      "temp": 14.5,
+      "humidity": 61,
+      "dewPoint": 7.2,
+      "pressure": 1023.3,
+      "pressureChange": "+0.8",
+      "windDirectionCode": "WNW",
+      "windSpeed": 7.5,
+      "visibility": "---",
+      "discomfortIndex": 58
+    },
+    {
+      "time": "9",
+      "weatherCode": "PARTLY_CLOUDY",
+      "temp": 15.6,
+      "humidity": 59,
+      "dewPoint": 7.6,
+      "pressure": 1024.6,
+      "pressureChange": "+1.3",
+      "windDirectionCode": "WNW",
+      "windSpeed": 7.1,
+      "visibility": "---",
+      "discomfortIndex": 60
+    },
+    {
+      "time": "12",
+      "weatherCode": "CLEAR",
+      "temp": 18.4,
+      "humidity": 53,
+      "dewPoint": 8.5,
+      "pressure": 1023.1,
+      "pressureChange": "-1.5",
+      "windDirectionCode": "NW",
+      "windSpeed": 6.6,
+      "visibility": "---",
+      "discomfortIndex": 63
+    },
+    {
+      "time": "15",
+      "weatherCode": "PARTLY_CLOUDY",
+      "temp": 19.4,
+      "humidity": 52,
+      "dewPoint": 9.4,
+      "pressure": 1022.0,
+      "pressureChange": "-1.1",
+      "windDirectionCode": "NNW",
+      "windSpeed": 7.2,
+      "visibility": "---",
+      "discomfortIndex": 65
+    },
+    {
+      "time": "18",
+      "weatherCode": "CLEAR",
+      "temp": 19.0,
+      "humidity": 59,
+      "dewPoint": 10.9,
+      "pressure": 1022.8,
+      "pressureChange": "+0.8",
+      "windDirectionCode": "NNW",
+      "windSpeed": 6.6,
+      "visibility": "---",
+      "discomfortIndex": 64
+    },
+    {
+      "time": "21",
+      "weatherCode": "CLEAR",
+      "temp": 18.4,
+      "humidity": 64,
+      "dewPoint": 11.4,
+      "pressure": 1023.2,
+      "pressureChange": "+0.4",
+      "windDirectionCode": "NW",
+      "windSpeed": 5.8,
+      "visibility": "---",
+      "discomfortIndex": 64
+    },
+    {
+      "time": "24",
+      "weatherCode": "CLEAR",
+      "temp": 17.4,
+      "humidity": 68,
+      "dewPoint": 11.5,
+      "pressure": 1022.3,
+      "pressureChange": "-0.9",
+      "windDirectionCode": "NW",
+      "windSpeed": 5.4,
+      "visibility": "---",
+      "discomfortIndex": 62
+    }
+  ]
+}
